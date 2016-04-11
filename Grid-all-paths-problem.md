@@ -7,6 +7,7 @@ The payoff:
 ```
 $ crystal build crystal/all_paths.cr --release
 $ time ./all_paths
+184756
 
 real	0m0.017s
 user	0m0.009s
