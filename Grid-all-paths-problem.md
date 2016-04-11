@@ -9,9 +9,9 @@ $ crystal build crystal/all_paths.cr --release
 $ time ./all_paths
 184756
 
-real	0m0.017s
-user	0m0.009s
-sys	    0m0.005s
+real	0m0.012s
+user	0m0.007s
+sys	    0m0.004s
 ```
 
 I think this shows, at least for problems of this scale, that the syntax of Go and C is not what makes them superior in performance to Ruby.  It's just that they have compilers.  :-)
