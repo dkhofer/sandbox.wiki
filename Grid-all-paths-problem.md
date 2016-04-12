@@ -43,9 +43,9 @@ sys	    0m0.002s
 
 Go:
 ```
-Gothics:go hofer$ go get github.com/cznic/mathutil
-Gothics:go hofer$ go build ./all_paths.go
-Gothics:go hofer$ time ./all_paths
+$ go get github.com/cznic/mathutil
+$ go build ./all_paths.go
+$ time ./all_paths
 184756
 
 real	0m0.013s
