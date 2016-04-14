@@ -18,7 +18,7 @@ This is very nearly as fast as the C code!  I think this example shows, at least
 
 ### Other languages
 
-To confirm this was a fair comparison, I ran the Ruby, C, and Go code on my laptop.
+To confirm this was a fair comparison, I ran the Ruby, C, and Go code on my laptop too.
 
 Ruby:
 ```
